@@ -1,0 +1,20 @@
+.space {
+  background-color: rgb(255, 255, 255);
+  width: 200px;
+  height: 400px;
+  border: 2px solid black;
+  text-align: justify;
+}
+div {
+  display: flex;
+  flex-direction: column;
+}
+.space1 {
+  width: 200px;
+  height: 600px;
+  border: 2px solid black;
+  text-align: justify;
+}
+h1 {
+  text-align: center;
+}

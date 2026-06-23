@@ -1,0 +1,17 @@
+* {
+  color: red;
+}
+* h1,
+p {
+  color: brown;
+  text-decoration: underline;
+}
+h1#s {
+  color: blue;
+}
+h1#e {
+  color: green;
+}
+#m {
+  color: blueviolet;
+}
