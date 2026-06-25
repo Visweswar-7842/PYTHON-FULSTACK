@@ -1,0 +1,47 @@
+body {
+  background-image: linear-gradient(to right, red, pink, blue);
+}
+.formarea {
+  height: 550px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+form > h2 {
+  text-align: center;
+  font-weight: bold;
+  text-decoration: underline;
+}
+form {
+  background-color: white;
+  width: 350px;
+  height: 450px;
+  padding: 30px;
+  border-radius: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+form > input {
+  height: 30px;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+.submit-buttons {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+button {
+  margin-top: 10px;
+  width: 120px;
+  height: 40px;
+  background-color: hotpink;
+  color: aqua;
+  font-weight: bold;
+  font-size: 15px;
+}
+button:hover {
+  background-color: blueviolet;
+  color: white;
+}
