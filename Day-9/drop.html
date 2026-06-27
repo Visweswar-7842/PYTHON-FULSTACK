@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      li {
+        list-style-type: none;
+      }
+      #drop-down > ol {
+        display: none;
+        background-color: antiquewhite;
+        border: 2px solid black;
+        width: 60px;
+      }
+      #drop-down > ol > li {
+        text-align: center;
+      }
+      #drop-down > ol > li:hover {
+        background-color: rgb(252, 204, 141);
+        text-align: center;
+      }
+
+      #drop-down:hover > ol {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+    </style>
+  </head>
+  <body>
+    <ol>
+      <li id="drop-down">
+        Pages
+        <ol>
+          <li>one</li>
+          <li>two</li>
+          <li>three</li>
+          <li>four</li>
+        </ol>
+      </li>
+    </ol>
+  </body>
+</html>
