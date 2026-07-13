@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0%;
+        padding: 0%;
+      }
+      .nav {
+        width: 100vw;
+        height: 10vh;
+        background-color: aqua;
+        display: grid;
+        grid-template-columns: 4fr 1fr 1fr 1fr 1fr 1fr;
+        align-items: center;
+        justify-content: center;
+      }
+      .logo {
+        background-color: crimson;
+        height: 10vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .quicklinks {
+        background-color: gray;
+        height: 10vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid black;
+      }
+      .quicklinks:hover {
+        background-color: darkgray;
+        color: white;
+      }
+      .logo:hover {
+        background-color: rgb(107, 5, 25);
+        color: white;
+      }
+      @media (max-width: 600px) {
+        .nav {
+          display: grid;
+          grid-template-columns: 1fr;
+        }
+      }
+      img {
+        width: 30vw;
+        height: 40vhpx;
+        border-radius: 10px;
+      }
+      .hero {
+        width: 100wh;
+        height: 100vh;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+      .hero > .image {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .hero > .text {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+      }
+      .hero > .text > h1 {
+        font-size: 9vw;
+        color: red;
+      }
+      .hero > .text p {
+        font-size: 2vw;
+      }
+      @media (max-width: 600px) {
+        .hero {
+          display: grid;
+          grid-template-columns: 1fr;
+        }
+      }
+      .card {
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+        justify-content: space-evenly;
+      }
+      .card > .card1 {
+        width: 25vw;
+        height: 50vh;
+        border: 2px solid black;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="nav">
+      <div class="logo"><h1>LOGO</h1></div>
+      <div class="quicklinks child1"><h3>HOME</h3></div>
+      <div class="quicklinks child2"><h3>ABOUT</h3></div>
+      <div class="quicklinks child3"><h3>HELP</h3></div>
+      <div class="quicklinks child4"><h3>SERVICES</h3></div>
+      <div class="quicklinks child5"><h3>CAREER</h3></div>
+    </div>
+    <div class="hero">
+      <div class="image"><img src="msd4.jpg" alt="msd" /></div>
+      <div class="text">
+        <h1>MS DHONI</h1>
+        <br />
+        <p>
+          Mahendra Singh Dhoni born was 7 July 1981 is an Indian professional
+          cricketer who plays as a right-handed batter and a wicket-keeper.
+          Widely regarded as one of the most prolific wicket-keeper batsmen and
+          captains, he represented the Indian cricket team and was the captain
+          of the team in limited overs formats from 2007 to 2017 and in Test
+          cricket from 2008 to 2014.
+        </p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card1">
+        <img src="msd2 copy.jpg" alt="" />
+        <h1>MS Dhoni</h1>
+        <p>
+          Mahendra Singh Dhoni born was 7 July 1981 is an Indian professional
+          cricketer who plays as a right-handed batter and a wicket-keeper.
+        </p>
+        <button>more</button>
+      </div>
+      <div class="card1">
+        <img src="msd2 copy.jpg" alt="" />
+        <h1>MS Dhoni</h1>
+        <p>
+          Mahendra Singh Dhoni born was 7 July 1981 is an Indian professional
+          cricketer who plays as a right-handed batter and a wicket-keeper.
+        </p>
+        <button>more</button>
+      </div>
+      <div class="card1">
+        <img src="msd2 copy.jpg" alt="" />
+        <h1>MS Dhoni</h1>
+        <p>
+          Mahendra Singh Dhoni born was 7 July 1981 is an Indian professional
+          cricketer who plays as a right-handed batter and a wicket-keeper.
+        </p>
+        <button>more</button>
+      </div>
+    </div>
+  </body>
+</html>

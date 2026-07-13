@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+    <style>
+      body {
+        width: 50vw;
+        height: 50vh;
+      }
+      .display {
+        width: 30vw;
+        height: 10vh;
+        border: 2px solid black;
+      }
+      .parent {
+        width: 30vw;
+        height: 50vh;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="display">
+      <h1 id="display"></h1>
+    </div>
+    <div class="parent">
+      <button onclick="ac()">AC</button>
+      <button onclick="removeLastch()">⌫</button>
+      <button onclick="enterVal('**')">**</button>
+      <button onclick="enterVal('/')">/</button>
+      <button onclick="enterVal('7')">7</button>
+      <button onclick="enterVal('8')">8</button>
+      <button onclick="enterVal('9')">9</button>
+      <button onclick="enterVal('*')">*</button>
+      <button onclick="enterVal('4')">4</button>
+      <button onclick="enterVal('5')">5</button>
+      <button onclick="enterVal('6')">6</button>
+      <button onclick="enterVal('-')">-</button>
+      <button onclick="enterVal('1')">1</button>
+      <button onclick="enterVal('2')">2</button>
+      <button onclick="enterVal('3')">3</button>
+      <button onclick="enterVal('+')">+</button>
+      <button onclick="enterVal('%')">%</button>
+      <button onclick="enterVal('0')">0</button>
+      <button onclick="enterVal('.')">.</button>
+      <button onclick="calc()">=</button>
+    </div>
+    <script>
+      let cal = "";
+      function enterVal(ch) {
+        let output = document.getElementById("display");
+        let updated = output.innerText + ch;
+        output.innerText = updated;
+      }
+      function calc() {
+        let output = document.getElementById("display");
+        let updated = eval(output.innerText);
+        output.innerText = updated;
+      }
+      function ac() {
+        let output = document.getElementById("display");
+        output.innerText = "";
+      }
+      function removeLastch() {
+        let output = document.getElementById("display");
+        let text = output.innerText;
+        let updated = text.slice(0, text.length - 1);
+        output.innerText = updated;
+      }
+    </script>
+  </body>
+</html>

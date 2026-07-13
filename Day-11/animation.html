@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+    <style>
+      img {
+        width: 150px;
+        height: auto;
+      }
+      #car {
+        margin-top: 50px;
+        animation-name: start;
+        animation-duration: 10s;
+        animation-timing-function: linear;
+        animation-delay: 3s;
+        animation-iteration-count: infinite;
+        animation-direction: alternate;
+        animation-fill-mode: both;
+      }
+      #bike {
+        animation-name: starts;
+        animation-duration: 10s;
+        animation-delay: 0s;
+        animation-timing-function: ease;
+        animation-iteration-count: 2;
+      }
+      #train {
+        animation-name: starttrain;
+        animation-duration: 10s;
+        animation-delay: 0s;
+        animation-timing-function: ease-in;
+        animation-iteration-count: 3;
+      }
+      #plane {
+        animation-name: startplane;
+        animation-duration: 10s;
+        animation-delay: 0s;
+        animation-timing-function: ease-out;
+        animation-iteration-count: 4;
+      }
+      #horse {
+        animation-name: starthorse;
+        animation-duration: 10s;
+        animation-delay: 0s;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+      }
+      @keyframes start {
+        0% {
+          transform: translateX(0px) rotate(0deg) skew(0deg) scale(0);
+        }
+        100% {
+          transform: translateX(1100px) rotate(360deg) skew(360deg) scale(2);
+        }
+      }
+      @keyframes starts {
+        from {
+          transform: translateX(0px);
+        }
+        to {
+          transform: translateX(1100px);
+        }
+      }
+      @keyframes starttrain {
+        from {
+          transform: translateX(0px);
+        }
+        to {
+          transform: translateX(1100px);
+        }
+      }
+      @keyframes startplane {
+        0% {
+          transform: translateX(0px) rotate(0deg);
+        }
+        100% {
+          transform: translateX(1100px) rotate(180deg);
+        }
+      }
+      @keyframes starthorse {
+        from {
+          transform: translateX(0px);
+        }
+        to {
+          transform: translateX(1100px);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <img id="car" src="car.webp" alt="error loading" />
+    <br />
+    <img id="bike" src="bike.jpg.png" alt="error" />
+    <br />
+    <img id="train" src="train.png" alt="train" />
+    <br />
+    <img id="plane" src="plane.png" alt="plane" />
+    <br />
+    <img id="horse" src="horse.png" alt="horse" />
+  </body>
+</html>

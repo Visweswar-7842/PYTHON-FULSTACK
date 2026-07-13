@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 id="al">Hello</h1>
+    <button onclick="changeDark()">dark</button>
+    <button onclick="changeLight()">light</button>
+    <script>
+      function changeDark() {
+        document.body.style = "background-color: black";
+        document.getElementById("al").style = "color:white";
+      }
+      function changeLight() {
+        document.body.style = "background-color: blue";
+        document.getElementById("al").style = "color:black";
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+    <style>
+      .parent {
+        width: 98%;
+        height: 700px;
+        border: 5px solid black;
+        padding: 5px;
+        overflow: auto;
+      }
+      .parent::-webkit-scrollbar {
+        display: none;
+      }
+      img {
+        width: 900px;
+        height: 650px;
+        border: solid 5px hotpink;
+      }
+      .group {
+        width: 100%;
+        height: 90px;
+        display: flex;
+        gap: 8px;
+        padding: 5px;
+
+        animation: scroll 20s linear 2s infinite normal;
+      }
+      .group > div {
+        flex: 1 0 auto;
+        padding: 10px;
+      }
+      @keyframes scroll {
+        from {
+          transform: translate(0%);
+        }
+        to {
+          transform: translate(-750%);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="parent">
+      <div class="group">
+        <div class="child1"><img src="msd7.jpg" alt="msd" /></div>
+        <div class="child2">
+          <img src="assects/0025f740781f26aabce3cf673c6f448f.jpg" alt="msd" />
+        </div>
+        <div class="child3">
+          <img
+            src="assects/360_F_1598151046_ebHgc5K2JjZgR2P7nlKDMaGIUbt56wMK.jpg"
+            alt="msd"
+          />
+        </div>
+        <div class="child4">
+          <img
+            src="assects/a_star_belongs_to_moon-20260114-0001.jpg"
+            alt="msd"
+          />
+        </div>
+        <div class="child5">
+          <img src="assects/ai.artera-20260114-0002.jpg" alt="msd" />
+        </div>
+        <div class="child6">
+          <img src="assects/ai.artera-20260114-0003.jpg" alt="msd" />
+        </div>
+        <div class="child7">
+          <img src="assects/ai.artera-20260114-0004.jpg" alt="msd" />
+        </div>
+        <div class="child8">
+          <img src="assects/ai.artera-20260114-0006.jpg" alt="msd" />
+        </div>
+        <div class="child9">
+          <img
+            src="assects/MV5BMTQ1MzAxMzc4N15BMl5BanBnXkFtZTgwNjc1MzA1MDE@._V1_.jpg"
+            alt="msd"
+          />
+        </div>
+        <div class="child10">
+          <img src="assects/prabhas-raja_d.webp" alt="msd" />
+        </div>
+        <div class="child11">
+          <img src="assects/wp14191253.jpg" alt="msd" />
+        </div>
+        <div class="child12"><img src="msd7.jpg" alt="msd" /></div>
+      </div>
+    </div>
+  </body>
+</html>
